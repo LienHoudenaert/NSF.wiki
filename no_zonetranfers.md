@@ -1,5 +1,3 @@
-# DO NOT ALLOW ZONETRANFERS
-
 ## SETUP:
 
 **Install bind9:**
