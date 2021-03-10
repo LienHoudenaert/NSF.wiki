@@ -1,6 +1,6 @@
-## NO ZONETRANFERS
+## DO NOT ALLOW ZONETRANFERS
 
-SETUP:
+### SETUP:
 
 **Install bind9:**
 $ sudo apt-get install bind9 dnsutils -y
